@@ -1,0 +1,27 @@
+
+>>> [START] Build Base
+[Struct] Base
+  > Desc: Initial Matrix
+  > Atoms: 96
+  > Cell: [10.22476406  8.85490542 12.52272734]
+------------------------------
+>>> [DONE ] Build Base
+============================================================
+JOB DASHBOARD: FCC Cu
+============================================================
+Output Dir: C:\Users\senji\Desktop\AOTU_cons\aoto_pure_ok\SF_layer_modify\outputs\AOTU_run\20260112_145600
+
+>>> [START] GSFE Batch Gen
+>>> [DONE ] GSFE Batch Gen
+
+>>> [START] Grid Cutting
+    ... Grid Cutting ...
+>>> [DONE ] Grid Cutting
+
+>>> [START] Basic Gen
+[Basic] Generated: C:\Users\senji\Desktop\AOTU_cons\aoto_pure_ok\SF_layer_modify\outputs\AOTU_run\20260112_145600\30_basic\Basic_FCC_Cu_sc3x3x3_vac1_N107.vasp
+>>> [DONE ] Basic Gen
+
+>>> [START] Stacking Enumeration
+>>> [DONE ] Stacking Enumeration
+Done. Logs: C:\Users\senji\Desktop\AOTU_cons\aoto_pure_ok\SF_layer_modify\outputs\AOTU_run\20260112_145600\run.log
