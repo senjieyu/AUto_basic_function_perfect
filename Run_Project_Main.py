@@ -187,6 +187,10 @@ if __name__ == "__main__":
         # 5. Stacking Enumeration (新增)
         if CFG.STACKING_ENUM_CONFIG.get("enable"):
             try:
+                # 注入是否生成少于 n_layers 的结构的配置
+                # 默认设为 False (只生成指定层数的)，或者 True (全部生成)，用户可在 main.py 修改
+                CFG.STACKING_ENUM_CONFIG["generate_shorter_layers"] = True 
+                
                 with stage("Stacking Enumeration", heartbeat=True):
                     stacking_enum.run_from_config(CFG.STACKING_ENUM_CONFIG, OUT)
             except Exception as e:
